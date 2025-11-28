@@ -1,0 +1,42 @@
+body {
+    Font-family: Arial, sans-serif;
+    background-color:#F2F2F2;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+/*Membuat Wadah Utama*/
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+/*judul dengan ID*/
+#judul {
+    text-align: center;
+    color: darkblue;
+    font-size: 36px;
+}
+
+/*paragraf dengan class*/
+.deskripsi {
+    font-size: 18px;
+    color: #555;
+    text-align: center;
+}
+ /*Daftar*/
+ ul {
+    margin-top: 15px;
+    line-height: 1.6;
+ }
+ .box {
+    margin-top:20px;
+    background-color:lightblue;
+    border:2px solid darkblue;
+    padding:15px;
+    border-radius:8px;
+ }
